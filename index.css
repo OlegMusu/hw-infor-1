@@ -1,0 +1,56 @@
+body {
+  font-family: "Google Sans", sans-serif;
+  text-align: center;
+  background-color: rgb(29, 29, 29);
+}
+
+header {
+    border-radius: 0 0 80px 80px;
+    height: 400px;
+    background-image: linear-gradient(rgba(29, 29, 29, 0.7)), url(./img/image.png);
+    background-repeat: no-repeat;
+    background-position: center center;
+    background-size: cover;
+
+}
+
+.smart-city-title {
+    font-size: 56px;
+    color: rgb(191, 204, 216);
+}
+
+.smart-city-text {
+    font-size: 26px;
+    color: rgb(148, 169, 187);
+}
+
+.link {
+  text-decoration: none;
+  color: rgb(97, 144, 185);
+}
+
+.smart-city-container {
+  display: flex;
+  padding: 0 400px;
+  gap: 50px;
+}
+
+.smart-city-title-2 {
+    font-size: 46px;
+    color: rgb(191, 204, 216);
+}
+
+.smart-city-text-2 {
+    font-size: 26px;
+    padding: 0 400px;
+    color: rgb(148, 169, 187);
+}
+
+.background-smart-city-title-2 {
+    margin-left: auto;
+    margin-right: auto;
+    width: 900px;
+    border-radius: 25px;
+    background-color: rgb(58, 58, 58);
+
+}
